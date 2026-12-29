@@ -1,0 +1,31 @@
+# EXP32Pro
+
+Especialista em ESP32, livre, para agentes de código. Todos os modelos, do ESP32 ao ESP32-P4.
+
+[Read in English](README.md)
+
+## O que vem dentro
+- Regras de trabalho: copiar antes de gravar, provar antes de dizer que funciona.
+- Dados dos nove modelos.
+- Cópia da memória, leitor da tabela de partições e guia de engenharia reversa.
+- Verificação de senhas escritas no código.
+- Programa para descobrir botões e fichas de placas.
+
+## Instalar (Claude Code)
+```
+git clone https://github.com/gazzire/EXP32Pro
+```
+Copie `skills/esp32pro` para `~/.claude/skills/` e digite `/esp32pro`.
+
+## Cinco exemplos
+1. `/esp32pro faça uma cópia do programa da minha placa`
+2. `/esp32pro qual modelo serve para um projeto com câmera?`
+3. `/esp32pro descubra os pinos dos meus botões`
+4. `/esp32pro o que tem dentro desta cópia de firmware?`
+5. `/esp32pro confira se há senhas no meu programa antes de publicar`
+
+## Testes
+```
+python -m unittest discover -s tests
+```
+Licença MIT.
