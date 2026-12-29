@@ -30,3 +30,6 @@ See `references/reverse-engineering.md`.
 
 ## Unknown buttons
 Flash `firmware/button_finder` (after a backup), then press each button and read the serial monitor.
+
+## Known boards
+See `boards/`.
