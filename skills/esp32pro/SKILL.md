@@ -21,3 +21,6 @@ Run `python scripts/chip.py c3` (data in `data/chips.json`). Numbers are referen
 
 ## Backup
 `python scripts/backup.py <port> copy.bin` (needs esptool). Restore: `esptool --port <port> write-flash 0 copy.bin`. The copy may hold passwords: do not publish it.
+
+## Reverse engineering
+See `references/reverse-engineering.md`.
