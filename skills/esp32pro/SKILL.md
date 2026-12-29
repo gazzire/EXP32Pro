@@ -15,3 +15,6 @@ Answer in the user's language, short and plain.
 5. Keep Wi-Fi passwords and keys out of the code (use a `secrets.h` that Git ignores).
 6. Reverse engineer only devices you own or are allowed to study.
 7. Ask the user only what the project, the conversation or the board itself cannot answer.
+
+## Chips
+Run `python scripts/chip.py c3` (data in `data/chips.json`). Numbers are reference values: confirm in the datasheet.
