@@ -24,3 +24,6 @@ Run `python scripts/chip.py c3` (data in `data/chips.json`). Numbers are referen
 
 ## Reverse engineering
 See `references/reverse-engineering.md`.
+
+## Before publishing code
+`python scripts/secrets_check.py <folder>` lists passwords and keys written in the code.
