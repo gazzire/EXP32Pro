@@ -18,3 +18,6 @@ Answer in the user's language, short and plain.
 
 ## Chips
 Run `python scripts/chip.py c3` (data in `data/chips.json`). Numbers are reference values: confirm in the datasheet.
+
+## Backup
+`python scripts/backup.py <port> copy.bin` (needs esptool). Restore: `esptool --port <port> write-flash 0 copy.bin`. The copy may hold passwords: do not publish it.
