@@ -1,0 +1,11 @@
+[
+  {"name": "ESP32", "cores": 2, "arch": "Xtensa", "mhz": 240, "sram_kb": 520, "radio": "Wi-Fi 4, Bluetooth Classic, BLE", "boot_gpio": 0, "usb_gpio": null},
+  {"name": "ESP32-S2", "cores": 1, "arch": "Xtensa", "mhz": 240, "sram_kb": 320, "radio": "Wi-Fi 4", "boot_gpio": 0, "usb_gpio": [19, 20]},
+  {"name": "ESP32-S3", "cores": 2, "arch": "Xtensa", "mhz": 240, "sram_kb": 512, "radio": "Wi-Fi 4, BLE", "boot_gpio": 0, "usb_gpio": [19, 20]},
+  {"name": "ESP32-C2", "cores": 1, "arch": "RISC-V", "mhz": 120, "sram_kb": 272, "radio": "Wi-Fi 4, BLE", "boot_gpio": 9, "usb_gpio": null},
+  {"name": "ESP32-C3", "cores": 1, "arch": "RISC-V", "mhz": 160, "sram_kb": 400, "radio": "Wi-Fi 4, BLE", "boot_gpio": 9, "usb_gpio": [18, 19]},
+  {"name": "ESP32-C5", "cores": 1, "arch": "RISC-V", "mhz": 240, "sram_kb": 384, "radio": "Wi-Fi 6 dual band, BLE, 802.15.4", "boot_gpio": 28, "usb_gpio": [13, 14]},
+  {"name": "ESP32-C6", "cores": 1, "arch": "RISC-V", "mhz": 160, "sram_kb": 512, "radio": "Wi-Fi 6, BLE, 802.15.4", "boot_gpio": 9, "usb_gpio": [12, 13]},
+  {"name": "ESP32-H2", "cores": 1, "arch": "RISC-V", "mhz": 96, "sram_kb": 320, "radio": "BLE, 802.15.4", "boot_gpio": 9, "usb_gpio": [26, 27]},
+  {"name": "ESP32-P4", "cores": 2, "arch": "RISC-V", "mhz": 400, "sram_kb": 768, "radio": "none", "boot_gpio": 35, "usb_gpio": [24, 25]}
+]
