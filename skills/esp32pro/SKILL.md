@@ -27,3 +27,6 @@ See `references/reverse-engineering.md`.
 
 ## Before publishing code
 `python scripts/secrets_check.py <folder>` lists passwords and keys written in the code.
+
+## Unknown buttons
+Flash `firmware/button_finder` (after a backup), then press each button and read the serial monitor.
