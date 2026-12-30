@@ -17,6 +17,7 @@ Ready sketches that warn you on Telegram: [recipes](skills/esp32pro/automation/R
 - [Fridge door](skills/esp32pro/automation/fridge_door/README.md): door left open.
 - [Freezer temperature](skills/esp32pro/automation/freezer_temperature/README.md): too warm for too long.
 - [Water leak](skills/esp32pro/automation/water_leak/README.md): water on the floor.
+- [Water tank](skills/esp32pro/automation/water_tank/README.md): almost empty or full.
 
 ## Install (Claude Code)
 ```
