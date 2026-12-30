@@ -11,6 +11,9 @@ Especialista em ESP32, livre, para agentes de código. Todos os modelos, do ESP3
 - Verificação de senhas escritas no código.
 - Programa para descobrir botões e fichas de placas.
 
+## Automação da casa
+Programas prontos que avisam no Telegram: [receitas](skills/esp32pro/automation/README.md) (em inglês).
+
 ## Instalar (Claude Code)
 ```
 git clone https://github.com/gazzire/EXP32Pro

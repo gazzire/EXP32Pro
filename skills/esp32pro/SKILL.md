@@ -31,5 +31,8 @@ See `references/reverse-engineering.md`.
 ## Unknown buttons
 Flash `firmware/button_finder` (after a backup), then press each button and read the serial monitor.
 
+## Home automation
+See `automation/README.md`: ready sketches and how to make a new one. Test with real sensors before trusting an alarm.
+
 ## Known boards
 See `boards/`.

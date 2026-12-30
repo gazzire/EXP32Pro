@@ -11,6 +11,9 @@ Free ESP32 expert skill for coding agents. All chips, from ESP32 to ESP32-P4.
 - Check for passwords written in the code.
 - Button finder sketch and board profiles.
 
+## Home automation
+Ready sketches that warn you on Telegram: [recipes](skills/esp32pro/automation/README.md).
+
 ## Install (Claude Code)
 ```
 git clone https://github.com/gazzire/EXP32Pro
