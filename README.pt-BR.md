@@ -14,6 +14,7 @@ Especialista em ESP32, livre, para agentes de código. Todos os modelos, do ESP3
 ## Automação da casa
 Programas prontos que avisam no Telegram: [receitas](skills/esp32pro/automation/README.md) (em inglês).
 - [Falta de energia](skills/esp32pro/automation/power_outage/README.md): quando caiu e por quanto tempo.
+- [Porta da geladeira](skills/esp32pro/automation/fridge_door/README.md): porta esquecida aberta.
 
 ## Instalar (Claude Code)
 ```
