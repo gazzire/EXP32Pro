@@ -17,6 +17,7 @@ Programas prontos que avisam no Telegram: [receitas](skills/esp32pro/automation/
 - [Porta da geladeira](skills/esp32pro/automation/fridge_door/README.md): porta esquecida aberta.
 - [Temperatura do freezer](skills/esp32pro/automation/freezer_temperature/README.md): quente por tempo demais.
 - [Vazamento](skills/esp32pro/automation/water_leak/README.md): água no chão.
+- [Caixa d'água](skills/esp32pro/automation/water_tank/README.md): quase vazia ou cheia.
 
 ## Instalar (Claude Code)
 ```
