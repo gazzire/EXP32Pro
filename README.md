@@ -14,6 +14,7 @@ Free ESP32 expert skill for coding agents. All chips, from ESP32 to ESP32-P4.
 ## Home automation
 Ready sketches that warn you on Telegram: [recipes](skills/esp32pro/automation/README.md).
 - [Power outage](skills/esp32pro/automation/power_outage/README.md): when it went out and for how long.
+- [Fridge door](skills/esp32pro/automation/fridge_door/README.md): door left open.
 
 ## Install (Claude Code)
 ```
