@@ -1,4 +1,4 @@
-![EXP32Pro](capa-exp32pro-animado.gif)
+![EXP32Pro](capa-exp32pro-grande.gif)
 
 # EXP32Pro
 
